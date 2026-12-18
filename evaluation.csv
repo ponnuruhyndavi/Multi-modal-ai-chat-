@@ -1,0 +1,19 @@
+Test,Expected Behavior,Actual Behavior,Status
+T01,Unknown provider rejected,Unknown provider validation error displayed,PASS
+T02,Blank prompt rejected,Empty message validation error displayed,PASS
+T03,Oversized prompt rejected,Prompt exceeding 2000 characters rejected,PASS
+T04,Independent conversations maintained,Two conversation histories remained separate,PASS
+T05,History limited to five turns,Only latest 10 messages retained,PASS
+T06,Valid response returned,Mock provider returned a valid response,PASS
+T07,Empty response handled,Empty fixture returned empty status,PASS
+T08,Provider exception displayed,Simulated provider failure returned error status,PASS
+T09,Missing API credentials rejected locally,Missing OpenAI credentials raised local error,PASS
+T10,Three streaming chunks combined,Three chunks combined successfully,PASS
+T11,Interrupted stream handled,Partial response and interruption status returned,PASS
+T12,Valid function call accepted,Allowed weather function accepted,PASS
+T13,Unknown function call rejected,Unknown function rejected,PASS
+T14,401 error classified,Authentication error classified,PASS
+T15,429 error classified,Rate limit error classified,PASS
+T16,503 error classified,Temporary provider failure classified,PASS
+T17,Zero and negative token boundaries tested,Zero accepted and negative token count rejected,PASS
+T18,Application exits safely,Application exited using exit command,PASS

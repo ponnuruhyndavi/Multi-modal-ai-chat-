@@ -1,0 +1,15 @@
+
+{
+    "valid": {
+        "status": "success",
+        "text": "This is a valid AI response."
+    },
+    "empty": {
+        "status": "success",
+        "text": ""
+    },
+    "exception": {
+        "status": "error",
+        "text": "Simulated provider failure."
+    }
+}
